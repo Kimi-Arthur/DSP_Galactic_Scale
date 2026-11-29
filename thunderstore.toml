@@ -4,8 +4,8 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "Galactic_Scale"
 name = "GalacticScale"
-versionNumber = "3.0.5"
-description = "v3.0.5 Constellation Edition: Unified .Translate() localization (zh-CN planet themes, UI & HUD)"
+versionNumber = "3.0.12"
+description = "v3.0.12 Constellation Edition: Clearer dropdown hover color + translate main menu update popup"
 websiteUrl = "https://github.com/Touhma/DSP_Plugins"
 containsNsfwContent = false
 
